@@ -1,0 +1,109 @@
+{
+  "bitkiler": [
+    {
+      "tur": "Domates",
+      "bilimsel_isim": "Solanum lycopersicum",
+      "isimler": ["domates", "tomato"],
+      "aciklama": "Domates, patlıcangiller familyasından bir bitkidir. Yıllık bir bitki olup, meyveleri tüketilir.",
+      "yetiştirme_ipuclari": {
+        "toprak": "İyi drene edilmiş, organik maddece zengin toprak tercih edilir. pH değeri 6.0-6.8 arası idealdir.",
+        "sulama": "Düzenli sulama gereklidir. Toprak nemli tutulmalı ancak su birikintisi oluşturulmamalıdır. Haftada 2-3 kez sulama yeterlidir.",
+        "sicaklik": "Optimal büyüme sıcaklığı 18-25°C arasıdır. 15°C'nin altında ve 30°C'nin üstünde büyüme yavaşlar.",
+        "isik": "Günde en az 6-8 saat direkt güneş ışığı gereklidir. 800-1200 lux arası ideal ışık seviyesidir.",
+        "gubreleme": "Dengeli bir gübre (10-10-10) ekimden 2 hafta sonra başlanmalı ve 2 haftada bir tekrarlanmalıdır.",
+        "hasat": "Meyveler tam kırmızı renge ulaştığında hasat edilir. Genellikle ekimden 60-80 gün sonra meyve vermeye başlar."
+      },
+      "hastaliklar": [
+        "Geç yanıklık (Phytophthora infestans)",
+        "Erken yanıklık (Alternaria solani)",
+        "Yaprak bitleri",
+        "Beyaz sinek"
+      ],
+      "onemli_notlar": "Domates bitkileri desteklenmeye ihtiyaç duyar. Kafes veya sırık kullanılmalıdır."
+    },
+    {
+      "tur": "Biber",
+      "bilimsel_isim": "Capsicum annuum",
+      "isimler": ["biber", "pepper", "acı biber", "tatlı biber"],
+      "aciklama": "Biber, patlıcangiller familyasından bir bitkidir. Acı ve tatlı çeşitleri bulunur.",
+      "yetiştirme_ipuclari": {
+        "toprak": "İyi drene edilmiş, hafif asidik toprak (pH 6.0-6.5) tercih edilir. Organik maddece zengin olmalıdır.",
+        "sulama": "Düzenli ve derin sulama yapılmalıdır. Toprak yüzeyi kurudukça sulama yapılır. Haftada 2-3 kez yeterlidir.",
+        "sicaklik": "Optimal büyüme sıcaklığı 21-27°C arasıdır. Gece sıcaklığı 15°C'nin altına düşmemelidir.",
+        "isik": "Günde en az 6 saat direkt güneş ışığı gereklidir. 900-1300 lux arası ideal ışık seviyesidir.",
+        "gubreleme": "Azot, fosfor ve potasyum içeren dengeli gübre kullanılmalıdır. Çiçeklenme döneminde fosfor ağırlıklı gübre tercih edilir.",
+        "hasat": "Meyveler istenen büyüklüğe ve renge ulaştığında hasat edilir. Düzenli hasat bitkinin daha fazla meyve vermesini teşvik eder."
+      },
+      "hastaliklar": [
+        "Bakteriyel leke hastalığı",
+        "Yaprak bitleri",
+        "Thrips",
+        "Beyaz sinek"
+      ],
+      "onemli_notlar": "Biber bitkileri sıcak havaları sever. Soğuk havalarda büyüme durur."
+    },
+    {
+      "tur": "Fesleğen",
+      "bilimsel_isim": "Ocimum basilicum",
+      "isimler": ["fesleğen", "basil", "reyhan"],
+      "aciklama": "Fesleğen, ballıbabagiller familyasından aromatik bir bitkidir. Mutfakta yaygın olarak kullanılır.",
+      "yetiştirme_ipuclari": {
+        "toprak": "İyi drene edilmiş, hafif alkali toprak (pH 6.5-7.5) tercih edilir. Organik maddece zengin olmalıdır.",
+        "sulama": "Toprak yüzeyi kurudukça sulama yapılır. Su birikintisi oluşturulmamalıdır. Haftada 2-3 kez yeterlidir.",
+        "sicaklik": "Optimal büyüme sıcaklığı 20-25°C arasıdır. 10°C'nin altında büyüme durur.",
+        "isik": "Günde 4-6 saat direkt güneş ışığı veya parlak dolaylı ışık gereklidir. 600-900 lux arası yeterlidir.",
+        "gubreleme": "Hafif bir sıvı gübre ayda bir kez uygulanabilir. Aşırı gübrelemeden kaçınılmalıdır.",
+        "hasat": "Yapraklar istenildiği zaman toplanabilir. Çiçeklenmeyi önlemek için çiçek tomurcukları koparılmalıdır."
+      },
+      "hastaliklar": [
+        "Yaprak leke hastalığı",
+        "Kök çürüklüğü",
+        "Yaprak bitleri"
+      ],
+      "onemli_notlar": "Fesleğen iç mekanlarda da yetiştirilebilir. Yaprakları sık sık toplamak bitkinin daha gür büyümesini sağlar."
+    },
+    {
+      "tur": "Maydanoz",
+      "bilimsel_isim": "Petroselinum crispum",
+      "isimler": ["maydanoz", "parsley"],
+      "aciklama": "Maydanoz, maydanozgiller familyasından iki yıllık bir bitkidir. Yaprakları ve kökleri tüketilir.",
+      "yetiştirme_ipuclari": {
+        "toprak": "İyi drene edilmiş, organik maddece zengin toprak tercih edilir. pH değeri 6.0-7.0 arası idealdir.",
+        "sulama": "Toprak sürekli nemli tutulmalıdır ancak su birikintisi oluşturulmamalıdır. Haftada 2-3 kez sulama yeterlidir.",
+        "sicaklik": "Optimal büyüme sıcaklığı 15-20°C arasıdır. Sıcak havalarda gölge tercih edilir.",
+        "isik": "Kısmi gölge veya filtrelenmiş güneş ışığı idealdir. Günde 4-6 saat ışık yeterlidir. 700-1000 lux arası uygundur.",
+        "gubreleme": "Azot ağırlıklı gübre tercih edilir. Ayda bir kez hafif gübre uygulanabilir.",
+        "hasat": "Yapraklar istenildiği zaman toplanabilir. Dış yapraklardan başlanarak hasat yapılır."
+      },
+      "hastaliklar": [
+        "Yaprak leke hastalığı",
+        "Kök çürüklüğü",
+        "Yaprak bitleri"
+      ],
+      "onemli_notlar": "Maydanoz tohumdan yetiştirilir ve çimlenmesi 2-3 hafta sürebilir. Sabırlı olunmalıdır."
+    },
+    {
+      "tur": "Nane",
+      "bilimsel_isim": "Mentha spicata",
+      "isimler": ["nane", "mint", "spearmint"],
+      "aciklama": "Nane, ballıbabagiller familyasından çok yıllık aromatik bir bitkidir. Hızlı yayılan bir bitkidir.",
+      "yetiştirme_ipuclari": {
+        "toprak": "Nemli, iyi drene edilmiş toprak tercih edilir. pH değeri 6.0-7.0 arası idealdir. Organik maddece zengin olmalıdır.",
+        "sulama": "Toprak sürekli nemli tutulmalıdır. Haftada 2-3 kez düzenli sulama yapılır. Kuraklığa dayanıklı değildir.",
+        "sicaklik": "Optimal büyüme sıcaklığı 18-22°C arasıdır. Sıcak havalarda gölge tercih edilir.",
+        "isik": "Kısmi gölge veya filtrelenmiş güneş ışığı idealdir. Günde 4-6 saat ışık yeterlidir. 600-900 lux arası uygundur.",
+        "gubreleme": "Hafif bir gübre ayda bir kez uygulanabilir. Aşırı gübrelemeden kaçınılmalıdır.",
+        "hasat": "Yapraklar istenildiği zaman toplanabilir. Çiçeklenmeden önce hasat yapmak en iyi aromayı verir."
+      },
+      "hastaliklar": [
+        "Pas hastalığı",
+        "Külleme",
+        "Yaprak bitleri",
+        "Kök çürüklüğü"
+      ],
+      "onemli_notlar": "Nane çok hızlı yayılır. Saksıda yetiştirmek veya kök bariyeri kullanmak önerilir."
+    }
+  ]
+}
+
+

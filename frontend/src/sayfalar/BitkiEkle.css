@@ -1,0 +1,16 @@
+.bitki-ekle-sayfasi {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.form-aksiyonlar {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.form-aksiyonlar .buton {
+  flex: 1;
+}
+
+

@@ -1,0 +1,40 @@
+.kayit-sayfasi {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+  padding: 2rem;
+}
+
+.kayit-kart {
+  background: white;
+  padding: 3rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.kayit-kart h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.kayit-giris-link {
+  text-align: center;
+  margin-top: 1.5rem;
+  color: #666;
+}
+
+.kayit-giris-link a {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.kayit-giris-link a:hover {
+  text-decoration: underline;
+}
+
+
